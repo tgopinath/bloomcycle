@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/bc_*,@drawable/ic_stat_bloom,@drawable/ic_shortcut_log,@drawable/ic_shortcut_mic" />

@@ -1,0 +1,786 @@
+{
+  "@@locale": "en",
+  "appName": "BloomCycle",
+  "tagline": "Bloom at your own rhythm.",
+  "byBanianTree": "by BanianTree",
+  "onbWelcomeTitle": "Welcome to BloomCycle",
+  "onbWelcomeBody": "A little care for every phase of you.",
+  "onbWelcomePrivacy": "No account needed. Everything stays on this phone.",
+  "onbStart": "Let's begin",
+  "onbLastTitle": "When did your last period start?",
+  "onbLastHint": "Tap a day. A close guess is fine.",
+  "onbLastDontRemember": "I don't remember",
+  "onbLengthTitle": "How long does your period usually last?",
+  "onbCycleTitle": "How many days are usually between your periods?",
+  "onbCycleHint": "Count from the first day of one period to the first day of the next.",
+  "notSure": "I'm not sure",
+  "daysCount": "{n, plural, =1{1 day} other{{n} days}}",
+  "@daysCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "onbRemindTitle": "How would you like us to remind you?",
+  "onbRemindHint": "You can change this anytime.",
+  "styleSound": "Sound",
+  "styleVoice": "Voice",
+  "styleVibration": "Vibration",
+  "styleSilent": "Silent notification",
+  "onbReadyTitle": "You're ready to bloom!",
+  "onbReadyBody": "Log what you like, when you like. Your estimates get better as you go.",
+  "onbOpen": "Open BloomCycle",
+  "next": "Next",
+  "skip": "Skip",
+  "back": "Back",
+  "done": "Done",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "undo": "Undo",
+  "close": "Close",
+  "yes": "Yes",
+  "no": "No",
+  "continueLabel": "Continue",
+  "learnMore": "Learn more",
+  "navToday": "Today",
+  "navCalendar": "Calendar",
+  "navInsights": "Insights",
+  "navSettings": "Settings",
+  "askBloom": "Just ask BloomCycle",
+  "voiceButtonLabel": "Voice assistant",
+  "goodMorning": "Good morning",
+  "goodAfternoon": "Good afternoon",
+  "goodEvening": "Good evening",
+  "greetingName": "{greeting}, {name}",
+  "@greetingName": {
+    "placeholders": {
+      "greeting": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "dayOfPeriod": "It's day {n} of your period.",
+  "@dayOfPeriod": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cycleDayLine": "Cycle day {n}",
+  "@cycleDayLine": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "takeItEasy": "Take today at your own pace.",
+  "notifications": "Notifications",
+  "nextExpectedIn": "Your next period is expected in",
+  "nextWindow": "Your next period may start between",
+  "nextAround": "Around {date}",
+  "@nextAround": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "rangeDates": "{from} – {to}",
+  "@rangeDates": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "expectedSoon": "Your period may start any day now",
+  "maybeLate": "Your period may be a little late",
+  "lateBy": "{n, plural, =1{1 day past the estimate} other{{n} days past the estimate}}",
+  "@lateBy": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lateGentle": "Cycles shift for many reasons — stress, travel, sleep. If you're worried, a doctor can help.",
+  "onPeriodTitle": "Period day {n}",
+  "@onPeriodTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "logEndHint": "Tap \"Period ended\" when it's over.",
+  "noDataTitle": "Let's start your rhythm",
+  "noDataBody": "Log your period when it comes and BloomCycle will start learning.",
+  "pausedTitle": "Predictions are paused",
+  "pausedBody": "You can still log anything. Turn predictions back on in Settings.",
+  "learningNote": "We're still learning your rhythm. Your estimates may change as you log more periods.",
+  "estimateNote": "Estimate based on your logged periods — not a guarantee.",
+  "irregularNote": "Your cycles vary, so this range is wider.",
+  "logPeriod": "Log period",
+  "periodEnded": "Period ended",
+  "phaseMenstrual": "Period",
+  "phaseFollicular": "Follicular",
+  "phaseOvulation": "Ovulation (estimate)",
+  "phaseLuteal": "Luteal",
+  "currentPhase": "Current phase",
+  "avgCycleShort": "Average cycle",
+  "howFeeling": "How are you feeling today?",
+  "logMore": "More",
+  "upcomingReminder": "Next reminder",
+  "noReminders": "No reminders yet",
+  "addReminder": "Add a reminder",
+  "water": "Water",
+  "sleep": "Sleep",
+  "energy": "Energy",
+  "glasses": "{n, plural, =1{1 glass} other{{n} glasses}}",
+  "@glasses": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursShort": "{h} h",
+  "@hoursShort": {
+    "placeholders": {
+      "h": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToLog": "Tap to log",
+  "energyLow": "Low",
+  "energyOk": "Okay",
+  "energyHigh": "High",
+  "logPeriodTitle": "Log your period",
+  "periodStartedOn": "Started on",
+  "today": "Today",
+  "yesterday": "Yesterday",
+  "pickDate": "Pick a date",
+  "flow": "Flow",
+  "flowLight": "Light",
+  "flowMedium": "Medium",
+  "flowHeavy": "Heavy",
+  "flowVeryHeavy": "Very heavy",
+  "spotting": "Spotting",
+  "spottingHint": "Light spotting is logged separately from your period.",
+  "periodLogged": "Period logged. Take care of yourself today.",
+  "periodEndedSaved": "Period end saved.",
+  "alreadyOnPeriod": "You already logged a period that started {date}.",
+  "@alreadyOnPeriod": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "dateInFuture": "Periods can't be logged in the future.",
+  "heavyCare": "Very heavy bleeding (soaking a pad or tampon every hour) or feeling faint is a reason to see a doctor soon.",
+  "feelingsTitle": "How are you today?",
+  "mood": "Mood",
+  "symptoms": "Symptoms",
+  "lifestyle": "Lifestyle",
+  "notes": "Private note",
+  "notesHint": "Only you can see this.",
+  "severity": "How strong?",
+  "mild": "Mild",
+  "moderate": "Moderate",
+  "severe": "Severe",
+  "addCustomSymptom": "Add your own",
+  "customSymptomHint": "e.g. Sore legs",
+  "saved": "Saved",
+  "severePainCare": "Severe pain that stops you from your day is worth talking to a doctor about.",
+  "exercise": "Exercise",
+  "appetite": "Appetite",
+  "cravings": "Cravings",
+  "minutes": "{n} min",
+  "@minutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "moodHappy": "Happy",
+  "moodCalm": "Calm",
+  "moodEnergetic": "Energetic",
+  "moodEmotional": "Emotional",
+  "moodSad": "Sad",
+  "moodIrritated": "Irritated",
+  "moodStressed": "Stressed",
+  "moodTired": "Tired",
+  "symCramps": "Cramps",
+  "symHeadache": "Headache",
+  "symBackPain": "Back pain",
+  "symBloating": "Bloating",
+  "symAcne": "Acne",
+  "symFatigue": "Fatigue",
+  "symNausea": "Nausea",
+  "symBreastTenderness": "Breast tenderness",
+  "symDizziness": "Dizziness",
+  "calendarTitle": "Calendar",
+  "jumpToday": "Today",
+  "prevMonth": "Previous month",
+  "nextMonth": "Next month",
+  "legendRecorded": "Period",
+  "legendPredicted": "Estimate",
+  "legendSpotting": "Spotting",
+  "legendSymptoms": "Logged",
+  "legendReminder": "Reminder",
+  "legendFertile": "Fertile (estimate)",
+  "daySummaryEmpty": "Nothing logged for this day.",
+  "logThisDay": "Log feelings",
+  "startPeriodHere": "Period started this day",
+  "endPeriodHere": "Period ended this day",
+  "predictedDay": "Estimated period day",
+  "fertileDay": "Estimated fertile day — not for contraception",
+  "cellRecorded": "period",
+  "cellPredicted": "estimated period",
+  "cellSpotting": "spotting",
+  "cellLogged": "has notes",
+  "cellToday": "today",
+  "insightsTitle": "Insights",
+  "range3": "3 months",
+  "range6": "6 months",
+  "range12": "1 year",
+  "rangeAll": "All",
+  "avgCycle": "Average cycle",
+  "avgPeriod": "Average period",
+  "variability": "Variation",
+  "variabilityValue": "± {n, plural, =1{1 day} other{{n} days}}",
+  "@variabilityValue": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "insightAvgCycle": "Your average cycle length is {n} days.",
+  "@insightAvgCycle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "insightAvgPeriod": "Your periods usually last around {n} days.",
+  "@insightAvgPeriod": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "insightSymptom": "You logged {symptom} during {k} of your last {n} periods.",
+  "@insightSymptom": {
+    "placeholders": {
+      "symptom": {
+        "type": "String"
+      },
+      "k": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "insightVaries": "Your cycle length has varied by up to {n} days.",
+  "@insightVaries": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "insightUnusual": "Your recent cycles are outside the usual 21–45 days. That can be normal for you — if it keeps happening, it's worth mentioning to a doctor.",
+  "insightsEmpty": "Log two periods to see your first cycle insights.",
+  "recentCycles": "Recent cycles",
+  "cycleBarLabel": "Cycle starting {date}: {n} days",
+  "@cycleBarLabel": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "currentCycle": "Now",
+  "commonSymptoms": "Common symptoms",
+  "moodPatterns": "Moods",
+  "energyPatterns": "Energy",
+  "timesLogged": "{n, plural, =1{once} other{{n} times}}",
+  "@timesLogged": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "listen": "Listen",
+  "cycleHistory": "Cycle history",
+  "notDiagnosis": "These are patterns from what you logged, not medical conclusions.",
+  "periodLasted": "{n, plural, =1{1 day} other{{n} days}} of period",
+  "@periodLasted": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "ongoing": "Ongoing",
+  "deletePeriodQ": "Delete this period?",
+  "deletePeriodBody": "This removes the record and updates your estimates.",
+  "periodDeleted": "Period deleted",
+  "editPeriod": "Edit period",
+  "startDate": "Start",
+  "endDate": "End",
+  "noEndYet": "Not ended yet",
+  "healthReport": "Health report",
+  "voiceTitle": "BloomCycle",
+  "voiceListening": "Listening…",
+  "voiceTapToSpeak": "Tap the flower and speak",
+  "voiceThinking": "One moment…",
+  "voiceTypeInstead": "Type instead",
+  "voiceTypeHint": "e.g. My period started today",
+  "voiceStop": "Stop",
+  "voiceRepeat": "Repeat",
+  "voiceStopSpeaking": "Stop speaking",
+  "voiceUnavailable": "Voice isn't available on this device right now. You can type instead.",
+  "voiceMicDenied": "Microphone access is off. You can type instead, or allow the microphone in your phone's settings.",
+  "voiceOnDevice": "Speech is processed on this phone.",
+  "voiceProvider": "Speech is processed by your phone's speech service (Google or Apple) and may use the internet. BloomCycle never stores audio or what you said.",
+  "voiceExamples": "Try saying",
+  "voiceEx1": "My period started today",
+  "voiceEx2": "When is my next period?",
+  "voiceEx3": "I have cramps",
+  "voiceEx4": "Remind me two days before",
+  "rNotUnderstood": "Sorry, I didn't catch that. You can say things like \"My period started today\" or \"When is my next period?\"",
+  "rPeriodStarted": "Got it. I've logged your period starting {when}. Take care of yourself.",
+  "@rPeriodStarted": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "rPeriodEnded": "Okay, I've noted that your period ended {when}.",
+  "@rPeriodEnded": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "rNoOpenPeriod": "I couldn't find a period that's in progress. Would you like to log one first?",
+  "rNextIn": "Your next period is estimated to begin in {n, plural, =0{today} =1{1 day} other{{n} days}}, around {date}.",
+  "@rNextIn": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "rNextWindow": "Your next period may start between {from} and {to}. I'm still learning your rhythm.",
+  "@rNextWindow": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "rDaysLeft": "{n, plural, =0{Your period may start today.} =1{About 1 day left.} other{About {n} days left.}}",
+  "@rDaysLeft": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "rLate": "Your period may be a little late — {n, plural, =1{1 day} other{{n} days}} past the estimate.",
+  "@rLate": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "rOnPeriod": "You're on day {n} of your period.",
+  "@rOnPeriod": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "rNoData": "I don't have enough information yet. Log your period when it comes and I'll start estimating.",
+  "rPaused": "Predictions are paused right now.",
+  "rDiscreet": "I've shown it on screen.",
+  "rLoggedSymptom": "Noted: {what} today. I hope you feel better soon.",
+  "@rLoggedSymptom": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "rLoggedMood": "Noted that you feel {what}.",
+  "@rLoggedMood": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "rLoggedFlow": "Okay, {what} flow logged for today.",
+  "@rLoggedFlow": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "rLoggedSpotting": "Spotting logged.",
+  "rAskTime": "What time would you like your reminder?",
+  "rAskDays": "How many days before your period should I remind you?",
+  "rReminderSet": "Your reminder is set for {time}, {n, plural, =0{on the day of your expected period} =1{1 day before your expected period} other{{n} days before your expected period}}.",
+  "@rReminderSet": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "rOpening": "Opening {screen}.",
+  "@rOpening": {
+    "placeholders": {
+      "screen": {
+        "type": "String"
+      }
+    }
+  },
+  "rPrivateOn": "Private mode is on. Notifications and spoken reminders won't mention your cycle.",
+  "rUndone": "Done — I undid that.",
+  "rNothingToUndo": "There's nothing to undo.",
+  "rCancelled": "Okay, cancelled.",
+  "rSaved": "Saved.",
+  "rHelp": "You can log your period, ask when it's due, log how you feel, set reminders, or open any screen. Try \"I have a headache\" or \"Show my calendar\".",
+  "rReportIntro": "Here's your summary.",
+  "rChangeSound": "Here are the reminder sounds. Tap one to hear it.",
+  "remindersTitle": "Reminders",
+  "remindersEmpty": "Gentle nudges, only when you want them.",
+  "newReminder": "New reminder",
+  "editReminder": "Edit reminder",
+  "reminderType": "What for?",
+  "kindUpcoming": "Before my period",
+  "kindStart": "Expected period day",
+  "kindEndCheckin": "Period end check-in",
+  "kindDailyLog": "Daily check-in",
+  "kindHydration": "Drink water",
+  "kindMedication": "Medication",
+  "kindWellness": "A moment for me",
+  "kindCustom": "Custom",
+  "kindFertile": "Fertile window (estimate)",
+  "whenLabel": "When?",
+  "daysBeforeLabel": "{n, plural, =0{On the expected date} =1{1 day before} other{{n} days before}}",
+  "@daysBeforeLabel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "everyDay": "Every day",
+  "onDate": "On a date",
+  "timeLabel": "Time",
+  "deliveryLabel": "How should it reach you?",
+  "soundLabel": "Sound",
+  "labelLabel": "Name (optional)",
+  "medicationHint": "e.g. Iron tablet",
+  "reminderSaved": "Reminder saved",
+  "reminderDeleted": "Reminder deleted",
+  "deleteReminderQ": "Delete this reminder?",
+  "notifPermissionDenied": "Notifications are off for BloomCycle, so reminders can't appear. You can turn them on in your phone's settings.",
+  "openPhoneSettings": "Open phone settings",
+  "notificationHistory": "Notification history",
+  "historyEmpty": "Reminders you've received will show here.",
+  "histDelivered": "Delivered",
+  "histOpened": "Opened",
+  "histSnoozed": "Snoozed",
+  "histDismissed": "Dismissed",
+  "diagnostics": "Reminder check-up",
+  "diagNotifications": "Notifications allowed",
+  "diagExact": "Exact timing (Alarms & reminders)",
+  "diagExactHint": "Without this, Android may deliver reminders a few minutes late to save battery.",
+  "diagPending": "Scheduled reminders",
+  "diagTimezone": "Time zone",
+  "diagBattery": "If reminders arrive late, set BloomCycle's battery use to \"Unrestricted\" in your phone settings.",
+  "diagIosFocus": "On iPhone, Focus and silent mode can hide or mute reminders. You can allow BloomCycle in Focus settings.",
+  "sendTest": "Send a test reminder",
+  "testSent": "Test reminder sent",
+  "allow": "Allow",
+  "on": "On",
+  "off": "Off",
+  "unknown": "Unknown",
+  "quietHours": "Quiet hours",
+  "quietHoursHint": "Reminders that fall in quiet hours arrive when they end.",
+  "from": "From",
+  "to": "To",
+  "snooze": "Snooze 1 hour",
+  "dismiss": "Dismiss",
+  "soundsTitle": "Reminder sound",
+  "sndGentleBell": "Gentle Bell",
+  "sndFlowerChime": "Flower Chime",
+  "sndMorningBirds": "Morning Birds",
+  "sndSoftPiano": "Soft Piano",
+  "sndWaterDrops": "Water Drops",
+  "sndRain": "Rain",
+  "sndOceanWaves": "Ocean Waves",
+  "sndBambooChime": "Bamboo Chime",
+  "sndGardenBreeze": "Garden Breeze",
+  "sndCalmMelody": "Calm Melody",
+  "sndStandardAlert": "Standard Alert",
+  "preview": "Play",
+  "nDiscreet": "A little reminder for you.",
+  "nVoiceDiscreet": "Hi, you have a BloomCycle reminder.",
+  "nUpcomingExplicit": "{n, plural, =0{Your period may start today.} =1{Your next period is expected tomorrow.} other{Your next period is expected in {n} days.}}",
+  "@nUpcomingExplicit": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "nEndCheckin": "Has your period ended? Tap to update.",
+  "nDailyLog": "How are you feeling today?",
+  "nHydration": "Time for a glass of water 💧",
+  "nWellness": "Take a little moment for yourself.",
+  "nFertileExplicit": "Your estimated fertile window starts soon.",
+  "nTestBody": "This is how your reminders will look.",
+  "channelName": "{sound} reminders",
+  "@channelName": {
+    "placeholders": {
+      "sound": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "Settings",
+  "secCycle": "Your cycle",
+  "secReminders": "Reminders",
+  "secVoice": "Voice",
+  "secLook": "Look & feel",
+  "secPrivacy": "Privacy & data",
+  "secLearn": "Learn",
+  "secAbout": "About",
+  "cycleSettings": "Cycle settings",
+  "nickname": "What should we call you?",
+  "nicknameHint": "Optional",
+  "usualPeriodLength": "Usual period length",
+  "usualCycleLength": "Usual cycle length",
+  "pausePredictions": "Pause predictions",
+  "pausePredictionsHint": "For pregnancy, after birth, hormonal changes, or any time you'd rather not see estimates.",
+  "pauseReason": "Reason (optional, private)",
+  "reasonPregnancy": "Pregnancy",
+  "reasonPostpartum": "After giving birth",
+  "reasonHormonal": "Hormonal changes",
+  "reasonOther": "Something else",
+  "showPhases": "Show cycle phases",
+  "fertileWindow": "Show fertile window estimates",
+  "fertileWindowHint": "Off by default. Calendar estimates are not reliable for contraception and don't confirm ovulation.",
+  "fertileConsentTitle": "About fertile estimates",
+  "fertileConsentBody": "These are calendar-based estimates from your past cycles. They can be wrong by several days and must not be used as birth control or to confirm ovulation.",
+  "iUnderstand": "I understand",
+  "voiceSettings": "Voice settings",
+  "voiceFeedback": "Spoken replies",
+  "voiceSpeed": "Speaking speed",
+  "voiceSlow": "Slower",
+  "voiceFast": "Faster",
+  "voicePick": "Voice",
+  "voiceDefault": "Phone default",
+  "voiceTest": "Hi! I'm BloomCycle. How are you feeling today?",
+  "voiceOnDeviceOnly": "Only use on-device speech",
+  "voiceOnDeviceOnlyHint": "If your phone can't recognise speech offline, voice will be turned off instead of using an online service.",
+  "voiceLangNote": "Voice works in the app's language when your phone supports it.",
+  "appearance": "Appearance",
+  "theme": "Theme",
+  "thCherry": "Cherry Blossom",
+  "thLavender": "Lavender Dream",
+  "thPeach": "Peach Bloom",
+  "thMint": "Mint Garden",
+  "thOcean": "Ocean Breeze",
+  "thCream": "Minimal Cream",
+  "thMidnight": "Midnight Bloom",
+  "darkMode": "Dark mode",
+  "modeSystem": "Match phone",
+  "modeLight": "Light",
+  "modeDark": "Dark",
+  "highContrast": "High contrast",
+  "reduceMotion": "Reduce motion",
+  "handedness": "Mic button side",
+  "rightHand": "Right",
+  "leftHand": "Left",
+  "textSizeNote": "Text follows your phone's font size setting.",
+  "language": "Language",
+  "languageSystem": "Match phone",
+  "translationNote": "Tamil and Hindi translations are awaiting professional review.",
+  "privacySecurity": "Privacy & security",
+  "privateMode": "Private reminders",
+  "privateModeHint": "Notifications say \"A little reminder for you.\" and never mention your cycle.",
+  "explicitConsentTitle": "Show cycle details in notifications?",
+  "explicitConsentBody": "Anyone who sees your lock screen could read messages like \"Your next period is expected in three days.\"",
+  "speakSensitive": "Speak cycle details out loud",
+  "speakSensitiveHint": "When off, BloomCycle shows cycle details on screen but doesn't say them aloud.",
+  "speakConsentTitle": "Speak cycle details out loud?",
+  "speakConsentBody": "People near you could hear things like \"Your next period is estimated to begin in three days.\"",
+  "appLock": "App lock",
+  "lockNone": "Off",
+  "lockBiometric": "Fingerprint / face",
+  "lockPin": "PIN",
+  "lockTimeout": "Lock after",
+  "immediately": "Immediately",
+  "afterMinutes": "{n, plural, =1{1 minute} other{{n} minutes}}",
+  "@afterMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "hidePreview": "Hide app preview in recent apps",
+  "biometricUnavailable": "Fingerprint or face unlock isn't set up on this phone.",
+  "setPin": "Set a 4–6 digit PIN",
+  "confirmPin": "Enter it again",
+  "pinMismatch": "Those PINs don't match. Try again.",
+  "enterPin": "Enter your PIN",
+  "wrongPin": "That PIN isn't right.",
+  "unlock": "Unlock",
+  "unlockReason": "Unlock BloomCycle",
+  "lockedTitle": "BloomCycle is locked",
+  "forgotPin": "Forgot your PIN?",
+  "forgotPinBody": "For your privacy, a forgotten PIN can't be recovered. You can erase BloomCycle's data on this phone and start fresh.",
+  "eraseAndReset": "Erase and start fresh",
+  "consentHistory": "Your choices",
+  "consentGranted": "Allowed",
+  "consentWithdrawn": "Turned off",
+  "conSpoken": "Spoken cycle details",
+  "conExplicit": "Detailed notifications",
+  "conFertility": "Fertile estimates",
+  "conExport": "Shared an export",
+  "voiceProcessing": "Voice processing",
+  "dataStaysHere": "Your records are encrypted and stored only on this phone. BloomCycle has no account, no ads, no analytics and no servers holding your data.",
+  "yourData": "Your data",
+  "exportTitle": "Export & reports",
+  "exportFormat": "Format",
+  "fmtPdf": "PDF report",
+  "fmtCsv": "Spreadsheet (CSV)",
+  "fmtJson": "Backup file (JSON)",
+  "exportRange": "Date range",
+  "rangeEverything": "Everything",
+  "exportInclude": "Include",
+  "incPeriods": "Period history",
+  "incCycles": "Cycle and period lengths",
+  "incFlow": "Flow",
+  "incSymptoms": "Symptoms and moods",
+  "incNotes": "Private notes",
+  "exportButton": "Create and share",
+  "exportConfirmTitle": "Share this report?",
+  "exportConfirmBody": "It contains your personal health records. It will only go where you choose in the next step.",
+  "reportTitle": "BloomCycle health report",
+  "reportDisclaimer": "User-recorded observations and estimates. Not a medical diagnosis.",
+  "reportGenerated": "Created {date}",
+  "@reportGenerated": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reportPeriod": "Covers {from} – {to}",
+  "@reportPeriod": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "colStart": "Start",
+  "colEnd": "End",
+  "colDays": "Period days",
+  "colCycle": "Cycle length",
+  "colFlow": "Heaviest flow",
+  "backupRestore": "Backup & restore",
+  "backupHint": "Create an encrypted backup you can keep somewhere safe, like your own cloud drive.",
+  "backupPassphrase": "Backup password",
+  "backupPassphraseHint": "At least 8 characters. You'll need it to restore — it can't be recovered.",
+  "createBackup": "Create encrypted backup",
+  "restoreBackup": "Restore from a backup",
+  "restoreConfirmTitle": "Restore this backup?",
+  "restoreConfirmBody": "This replaces the records on this phone with the ones in the backup.",
+  "restoreDone": "{n, plural, =1{Restored 1 period} other{Restored {n} periods}}",
+  "@restoreDone": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "restoreFailed": "That file couldn't be restored. Check the password and that it's a BloomCycle backup.",
+  "passwordTooShort": "Use at least 8 characters.",
+  "deleteAll": "Delete all my data",
+  "deleteAllHint": "Erases every record, reminder and setting from this phone.",
+  "deleteAllTitle": "Delete everything?",
+  "deleteAllBody": "All periods, logs, notes, reminders and settings will be erased from this phone. This can't be undone. Backups you saved elsewhere are not affected.",
+  "deleteAllType": "Type DELETE to confirm",
+  "deleteAllDone": "Everything has been erased.",
+  "learnTitle": "Learn",
+  "reviewPending": "Educational content — awaiting medical review. Not medical advice.",
+  "seeDoctorTitle": "When to see a doctor",
+  "help": "Help & support",
+  "helpBody": "BloomCycle works offline. If reminders don't arrive, open Reminder check-up. For anything else, write to support@baniantreee.com.",
+  "privacyPolicy": "Privacy policy",
+  "terms": "Terms of use",
+  "medicalDisclaimer": "Medical disclaimer",
+  "version": "Version {v}",
+  "@version": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "shortcutLog": "Log period",
+  "shortcutAsk": "Ask BloomCycle",
+  "errorGeneric": "Something went wrong. Please try again.",
+  "lockScreenCover": "BloomCycle",
+  "centerHand": "Center"
+}

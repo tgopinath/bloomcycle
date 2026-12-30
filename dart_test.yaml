@@ -1,0 +1,3 @@
+tags:
+  screenshots:
+    skip: "Design-review renders; run with --tags screenshots --update-goldens"
