@@ -9,14 +9,14 @@ import '../core/notifications/reminder_scheduler.dart';
 import '../core/utilities/day.dart';
 import '../shared/models/models.dart';
 import 'state.dart';
+import '../core/localization/words.dart';
 
 enum StartResult { logged, alreadyLogged, future }
 
 /// Strings outside a BuildContext (notifications, voice) in the app's language.
 final lProvider = Provider<L>((ref) {
   final code = ref.watch(prefsProvider).locale;
-  final sys = WidgetsBinding.instance.platformDispatcher.locale.languageCode;
-  final lang = code == 'system' ? (['en', 'ta', 'hi'].contains(sys) ? sys : 'en') : code;
+  final lang = code == 'system' ? deviceLanguage() : code;
   return lookupL(Locale(lang));
 });
 

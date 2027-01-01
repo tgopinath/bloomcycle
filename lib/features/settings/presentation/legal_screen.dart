@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../core/localization/app_localizations.dart';
 import '../../../core/theme/tokens.dart';
+import '../../../core/localization/words.dart';
 
 /// In-app drafts. Full drafts for the stores live in docs/store/. Both need legal review before release.
 class LegalScreen extends StatelessWidget {
@@ -12,6 +13,7 @@ class LegalScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final l = L.of(context);
     final c = context.bc;
+    String w(String s) => Words.of(l.localeName, s);
     final (title, sections) = switch (doc) {
       'privacy' => (l.privacyPolicy, _privacy),
       'terms' => (l.terms, _terms),
@@ -21,11 +23,11 @@ class LegalScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: Text(title)),
       body: ListView(padding: const EdgeInsets.fromLTRB(20, 4, 20, 40), children: [
-        if (doc != 'help') Text('Draft · December 2026 · pending legal review', style: context.tt.bodyMedium?.copyWith(fontStyle: FontStyle.italic)),
+        if (doc != 'help') Text(w('Draft · December 2026 · pending legal review'), style: context.tt.bodyMedium?.copyWith(fontStyle: FontStyle.italic)),
         for (final s in sections) ...[
-          if (s.$1.isNotEmpty) ...[const SizedBox(height: 18), Semantics(header: true, child: Text(s.$1, style: context.tt.titleMedium))],
+          if (s.$1.isNotEmpty) ...[const SizedBox(height: 18), Semantics(header: true, child: Text(w(s.$1), style: context.tt.titleMedium))],
           const SizedBox(height: 6),
-          Text(s.$2, style: context.tt.bodyLarge?.copyWith(color: c.ink, height: 1.5)),
+          Text(w(s.$2), style: context.tt.bodyLarge?.copyWith(color: c.ink, height: 1.5)),
         ],
       ]),
     );

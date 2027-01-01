@@ -158,11 +158,12 @@ class _BloomCycleAppState extends ConsumerState<BloomCycleApp> with WidgetsBindi
         GlobalCupertinoLocalizations.delegate,
       ],
       routerConfig: _router,
-      builder: (ctx, child) => Stack(children: [
+      // The layout stays the same in every language, Arabic too.
+      builder: (ctx, child) => Directionality(textDirection: TextDirection.ltr, child: Stack(children: [
         child!,
         if (locked && prefs.lockMode != 'none') const Positioned.fill(child: LockScreen()),
         if (_cover && !locked) Positioned.fill(child: _PrivacyCover(colors: colors)),
-      ]),
+      ])),
     );
   }
 }

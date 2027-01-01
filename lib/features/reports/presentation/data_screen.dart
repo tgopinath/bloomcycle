@@ -81,7 +81,9 @@ class _DataScreenState extends ConsumerState<DataScreen> {
       final from = _months == 0 ? DateTime.utc(1900) : DateTime.utc(now.year, now.month - _months, now.day);
       final o = ReportOptions(from: from, to: now, periods: _periods, cycles: _cycles, flow: _flow, symptoms: _symptoms, notes: _notes);
       final custom = {for (final s in await db.select(db.customSymptoms).get()) s.id: s.label};
-      final b = ReportBuilder(l, await db.allPeriods(), await db.allDays(), custom);
+      // The PDF font has Latin and Cyrillic letters only; other scripts get the report in English.
+      final latin = !const {'ta', 'hi', 'zh', 'ja', 'ko', 'ar'}.contains(l.localeName);
+      final b = ReportBuilder(_format == 'pdf' && !latin ? lookupL(const Locale('en')) : l, await db.allPeriods(), await db.allDays(), custom);
       switch (_format) {
         case 'pdf':
           await _share(await _write('BloomCycle-report-$stamp.pdf', await b.pdf(o)), 'application/pdf');

@@ -34,6 +34,16 @@ class SpeechService {
   /// Best matching recogniser locale for the app language.
   String? localeFor(String lang) {
     final prefs = switch (lang) {
+      'zh' => ['zh_CN', 'zh-CN', 'cmn-Hans-CN', 'zh'],
+      'ja' => ['ja_JP', 'ja-JP', 'ja'],
+      'es' => ['es_MX', 'es-MX', 'es_US', 'es-US', 'es_ES', 'es-ES', 'es'],
+      'fr' => ['fr_FR', 'fr-FR', 'fr'],
+      'de' => ['de_DE', 'de-DE', 'de'],
+      'pt' => ['pt_BR', 'pt-BR', 'pt'],
+      'ru' => ['ru_RU', 'ru-RU', 'ru'],
+      'ar' => ['ar_SA', 'ar-SA', 'ar'],
+      'id' => ['id_ID', 'id-ID', 'in_ID', 'id'],
+      'ko' => ['ko_KR', 'ko-KR', 'ko'],
       'ta' => ['ta_IN', 'ta-IN', 'ta'],
       'hi' => ['hi_IN', 'hi-IN', 'hi'],
       _ => ['en_IN', 'en-IN', 'en_US', 'en-US', 'en_GB', 'en'],

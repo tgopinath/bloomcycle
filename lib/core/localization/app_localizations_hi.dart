@@ -1333,7 +1333,7 @@ class LHi extends L {
 
   @override
   String get translationNote =>
-      'तमिल और हिंदी अनुवाद की पेशेवर समीक्षा अभी बाकी है।';
+      'अंग्रेज़ी के अलावा बाकी अनुवादों की पेशेवर समीक्षा बाकी है।';
 
   @override
   String get privacySecurity => 'प्राइवेसी और सुरक्षा';

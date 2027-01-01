@@ -649,7 +649,7 @@
   "textSizeNote": "Text follows your phone's font size setting.",
   "language": "Language",
   "languageSystem": "Match phone",
-  "translationNote": "Tamil and Hindi translations are awaiting professional review.",
+  "translationNote": "Translations other than English are awaiting professional review.",
   "privacySecurity": "Privacy & security",
   "privateMode": "Private reminders",
   "privateModeHint": "Notifications say \"A little reminder for you.\" and never mention your cycle.",

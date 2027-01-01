@@ -121,7 +121,7 @@ class VoiceController extends Notifier<VoiceState> {
   Future<void> handle(String text) async {
     state = state.copy(status: VoiceStatus.thinking, transcript: text);
     final now = ref.read(clockProvider);
-    final i = IntentParser.parse(text, today: now);
+    final i = IntentParser.parse(text, today: now, lang: l.localeName);
     final actions = ref.read(actionsProvider);
 
     // Follow-up answers to a pending question.

@@ -1,5 +1,6 @@
 import '../../shared/models/models.dart';
 import '../utilities/day.dart';
+import 'intent_words.dart';
 
 /// Every intent BloomCycle understands. Rule-based and offline: no audio or text leaves the phone here.
 enum IntentType {
@@ -64,7 +65,7 @@ class IntentParser {
   static int? _num(String token) => int.tryParse(token) ?? _numbers[token];
 
   static final _symptoms = <String, List<String>>{
-    'cramps': ['cramp', 'cramps', 'cramping', 'stomach pain', 'stomach ache', 'tummy ache', 'period pain', 'வயிற்று வலி', 'வயிறு வலி', 'पेट दर्द', 'पेट में दर्द', 'ऐंठन'],
+    'cramps': ['cramp', 'cramps', 'cramping', 'stomach pain', 'stomach ache', 'tummy ache', 'period pain', 'வயிற்று வலி', 'வயிறு வலி', 'வயிற்றுப் பிடிப்பு', 'पेट दर्द', 'पेट में दर्द', 'ऐंठन'],
     'headache': ['headache', 'head ache', 'head hurts', 'migraine', 'தலைவலி', 'தலை வலி', 'सिरदर्द', 'सिर दर्द', 'सर दर्द'],
     'back_pain': ['back pain', 'backache', 'back ache', 'back hurts', 'முதுகு வலி', 'முதுகுவலி', 'कमर दर्द', 'पीठ दर्द'],
     'bloating': ['bloat', 'bloated', 'bloating', 'வயிறு உப்புசம்', 'உப்புசம்', 'पेट फूलना', 'सूजन'],
@@ -108,12 +109,12 @@ class IntentParser {
 
   static String normalize(String s) => s
       .toLowerCase()
-      .replaceAll(RegExp(r"[.,!?;:'’।]"), ' ')
+      .replaceAll(RegExp(r"[.,!?;:'’।。、，！？¿¡،؟]"), ' ')
       .replaceAll(RegExp(r'\s+'), ' ')
       .trim();
 
-  static VoiceIntent parse(String raw, {required DateTime today}) {
-    final t = normalize(raw);
+  static VoiceIntent parse(String raw, {required DateTime today, String lang = 'en'}) {
+    final t = toEnglish(normalize(raw), lang);
     if (t.isEmpty) return const VoiceIntent(IntentType.unknown);
     final now = dayOf(today);
 
@@ -165,7 +166,7 @@ class IntentParser {
     final started = _hasAny(t, ['started', 'start', 'starts', 'began', 'begun', 'came', 'arrived', 'got my', 'தொடங்கியது', 'தொடங்கிச்சு', 'தொடங்கிவிட்டது', 'ஆரம்பம்', 'ஆரம்பித்தது', 'வந்தது', 'வந்துருச்சு', 'வந்துவிட்டது', 'शुरू', 'आ गया', 'आए', 'आया']);
     final ended = _hasAny(t, ['ended', 'end', 'stopped', 'over', 'finished', 'done', 'முடிந்தது', 'முடிஞ்சது', 'முடிந்துவிட்டது', 'நின்றது', 'நின்னுடுச்சு', 'खत्म', 'ख़त्म', 'बंद', 'रुक गया']);
     final asksWhen = _hasAny(t, ['when', 'next', 'expected', 'due', 'எப்போது', 'எப்ப', 'எப்பொழுது', 'அடுத்த', 'कब', 'अगला', 'अगली']);
-    final question = _hasAny(t, ['when', 'எப்போது', 'எப்ப', 'कब']) || raw.trim().endsWith('?');
+    final question = _hasAny(t, ['when', 'எப்போது', 'எப்ப', 'कब']) || RegExp(r'[?？؟]$').hasMatch(raw.trim());
 
     if (_hasAny(t, ['how many days', 'days left', 'days until', 'days to go', 'எத்தனை நாள்', 'कितने दिन'])) {
       return const VoiceIntent(IntentType.daysLeft);

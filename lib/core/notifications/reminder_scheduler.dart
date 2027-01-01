@@ -15,6 +15,7 @@ import '../database/database.dart';
 import '../localization/app_localizations.dart';
 import '../utilities/day.dart';
 import 'reminder_planner.dart';
+import '../localization/words.dart';
 
 const soundKeys = [
   'gentle_bell',
@@ -83,11 +84,7 @@ class ReminderScheduler {
       tz.setLocalLocation(tz.UTC);
       timeZone = 'UTC';
     }
-    final l = lookupL(PlatformDispatcher.instance.locale.languageCode == 'ta'
-        ? const Locale('ta')
-        : PlatformDispatcher.instance.locale.languageCode == 'hi'
-            ? const Locale('hi')
-            : const Locale('en'));
+    final l = lookupL(Locale(deviceLanguage()));
     await plugin.initialize(
       settings: InitializationSettings(
         android: const AndroidInitializationSettings('@drawable/ic_stat_bloom'),

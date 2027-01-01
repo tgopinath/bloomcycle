@@ -40,7 +40,7 @@ class VoiceOutput {
     await _ensure();
     lastSpoken = text;
     await _tts.stop();
-    final locale = switch (lang) { 'ta' => 'ta-IN', 'hi' => 'hi-IN', _ => 'en-IN' };
+    final locale = switch (lang) { 'ta' => 'ta-IN', 'hi' => 'hi-IN', 'zh' => 'zh-CN', 'ja' => 'ja-JP', 'es' => 'es-MX', 'fr' => 'fr-FR', 'de' => 'de-DE', 'pt' => 'pt-BR', 'ru' => 'ru-RU', 'ar' => 'ar-SA', 'id' => 'id-ID', 'ko' => 'ko-KR', _ => 'en-IN' };
     final ok = await _tts.isLanguageAvailable(locale);
     await _tts.setLanguage(ok == true ? locale : (lang == 'en' ? 'en-US' : locale));
     if (voiceName.isNotEmpty) {

@@ -7,6 +7,7 @@ import '../../../core/accessibility/scroll_registry.dart';
 import '../../../core/localization/app_localizations.dart';
 import '../../../core/theme/tokens.dart';
 import '../../../shared/components/components.dart';
+import '../../../core/localization/words.dart';
 
 class SettingsScreen extends ConsumerStatefulWidget {
   const SettingsScreen({super.key});
@@ -34,7 +35,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
             BloomCard(padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4), child: Column(children: tiles)),
           ]),
         );
-    final langName = switch (p.locale) { 'en' => 'English', 'ta' => 'தமிழ்', 'hi' => 'हिन्दी', _ => l.languageSystem };
+    final langName = languages[p.locale] ?? l.languageSystem;
     return Scaffold(
       appBar: AppBar(title: Text(l.settingsTitle)),
       body: PageWash(
@@ -79,9 +80,11 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
     final current = ref.read(prefsProvider).locale;
     final v = await showModalBottomSheet<String>(
       context: context,
+      isScrollControlled: true,
+      useSafeArea: true,
       builder: (ctx) => SafeArea(
-        child: Column(mainAxisSize: MainAxisSize.min, children: [
-          for (final o in [('system', l.languageSystem), ('en', 'English'), ('ta', 'தமிழ்'), ('hi', 'हिन्दी')])
+        child: ListView(shrinkWrap: true, children: [
+          for (final o in [('system', l.languageSystem), for (final e in languages.entries) (e.key, e.value)])
             ListTile(
               title: Text(o.$2),
               trailing: current == o.$1 ? const Icon(Icons.check_rounded) : null,

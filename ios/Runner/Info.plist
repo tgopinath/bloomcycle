@@ -22,6 +22,22 @@
 	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+		<string>zh-Hans</string>
+		<string>ja</string>
+		<string>es</string>
+		<string>fr</string>
+		<string>de</string>
+		<string>pt</string>
+		<string>ru</string>
+		<string>ar</string>
+		<string>hi</string>
+		<string>ta</string>
+		<string>id</string>
+		<string>ko</string>
+	</array>
 	<key>CFBundleName</key>
 	<string>bloomcycle</string>
 	<key>CFBundlePackageType</key>

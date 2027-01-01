@@ -1333,7 +1333,7 @@ class LEn extends L {
 
   @override
   String get translationNote =>
-      'Tamil and Hindi translations are awaiting professional review.';
+      'Translations other than English are awaiting professional review.';
 
   @override
   String get privacySecurity => 'Privacy & security';
